@@ -1,0 +1,31 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.ap_
+*.aab
+
+# Android Studio
+*.hprof
+
+# ESP32
+esp32-firmware/**/.pio
+esp32-firmware/FishFeederMain/secrets.h
+
+# Secrets
+.env
+
+# JVM crash logs
+hs_err_pid*.log
+replay_pid*.log
+
+# Kotlin compiler cache
+.kotlin/
